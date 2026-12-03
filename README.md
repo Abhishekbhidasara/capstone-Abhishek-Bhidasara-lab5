@@ -25,6 +25,6 @@ How to Run
 1. Keep inddex.html and styele.css in the same folder.
 2. Open inddex.html in Chrome or Edge.
 3. Optional: use VS Code with Live Server.
-Live demo: http://127.0.0.1:5500/capstone/inddex.html
+Live demo:  https://abhishekbhidasara.github.io/capstone-Abhishek-Bhidasara-lab5/
 Technologies used: HTML5, CSS3, Flexbox, CSS Grid, and responsive
 media queries.
